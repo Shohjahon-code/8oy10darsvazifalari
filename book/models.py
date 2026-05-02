@@ -12,6 +12,7 @@ class Author(models.Model):
 
 class Comment(models.Model):
     name = models.CharField(max_length=100)
+    duration = models.IntegerField()
     description = models.TextField()
     is_sticker = models.BooleanField(default=True)
 
